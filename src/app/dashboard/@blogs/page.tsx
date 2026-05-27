@@ -4,7 +4,7 @@
 export default function BlogPage() {
   return (
     <div>
-      Component for Blog render here
+     component for Blog Render here
     </div>
   )
 }
