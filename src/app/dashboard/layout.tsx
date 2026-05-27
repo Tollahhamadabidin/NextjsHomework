@@ -5,12 +5,14 @@ export default function DashboardLayout({
     children,
     products,
     blogs,
-    setting
+    setting,
+    modal,
 } : {
     children: React.ReactNode,
     products: React.ReactNode,
     blogs: React.ReactNode,
-    setting: React.ReactNode
+    setting: React.ReactNode,
+    modal: React.ReactNode
 }) {
   return (
     <section className="grid grid-cols4- gap-5">
@@ -29,6 +31,8 @@ export default function DashboardLayout({
       {products}
       {blogs}
       {setting} */}
+      {modal}
     </section>
+    
   )
 }

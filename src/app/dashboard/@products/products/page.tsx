@@ -49,7 +49,8 @@ async function getProducts() {
     return products.data ?? products.content ?? products ?? [];
   } catch (err) {
     console.error("Fetch error:", err);
-    throw new Error("Failed to fetch data from api");
+    //throw new Error("Failed to fetch data from api");
+    return [];  
   }
 }
 
