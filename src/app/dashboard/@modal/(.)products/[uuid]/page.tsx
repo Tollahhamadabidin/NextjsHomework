@@ -13,7 +13,7 @@ async function getProduct(uuid: string): Promise<ProductType> {
 }
 
 export default function ProductModal({ params }: { params: Promise<{ uuid: string }> }) {
-  const { uuid } = use(params);  // 👈 unwrap params with use()
+  const { uuid } = use(params);
   const router = useRouter();
   const [product, setProduct] = useState<ProductType | null>(null);
 

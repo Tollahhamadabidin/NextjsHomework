@@ -1,10 +1,4 @@
 
-
-
-
-
-"use client";
-
 import {  Modal } from "flowbite-react";
 import { useState } from "react";
 import { Button, Checkbox, Label, TextInput } from "flowbite-react";

@@ -5,12 +5,15 @@ async function getProduct(uuid: string): Promise<ProductType> {
   const baseUrl = "https://ishop.cheat.casa/api/v1";
   const res = await fetch(`${baseUrl}/products/${uuid}`, { cache: "no-store" });
   const json = await res.json();
-  return json.data ?? json;
+  return json;
 }
 
-export default async function ProductDetailPage({ params }: { params: { uuid: string } }) {
-  const product = await getProduct(params.uuid);
-
+export default async function ProductDetailPage({ params }: 
+  { params:Promise<{uuid: string}> }) {
+    const {uuid} = await params;
+    console.log("====> uuid", uuid)
+  
+  const product = await getProduct(uuid);
   return (
     <div className="max-w-lg mx-auto mt-10 p-6 bg-white rounded-2xl shadow">
       <Image
